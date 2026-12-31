@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" font-family="Roboto, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><filter id="e" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000" flood-opacity="0.28"/></filter><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00897b"/><stop offset="1" stop-color="#00897b" stop-opacity="0.55"/></linearGradient></defs>
+<rect x="8" y="8" width="544" height="284" rx="14" fill="#161b26" filter="url(#e)"/>
+<rect x="8" y="8" width="544" height="6" rx="3" fill="url(#g)"/>
+<circle cx="52" cy="58" r="24" fill="#00897b" fill-opacity="0.18"/>
+<text x="52" y="68" font-size="24" text-anchor="middle">♿</text>
+<text x="92" y="56" font-size="21" font-weight="700" fill="#eceff4">Accessibility Testing</text>
+<text x="92" y="76" font-size="12" fill="#9aa4b2">Krishna Mohan Kolamala · Seismic</text>
+<g><rect x="28" y="96" width="67" height="24" rx="12" fill="#00897b" fill-opacity="0.16"/><text x="62" y="112" font-size="11.5" fill="#00897b" text-anchor="middle" font-weight="600">Axe-core</text></g>
+<g><rect x="103.2" y="96" width="99" height="24" rx="12" fill="#00897b" fill-opacity="0.16"/><text x="153" y="112" font-size="11.5" fill="#00897b" text-anchor="middle" font-weight="600">WCAG 2.1 A/AA</text></g>
+<g><rect x="210.4" y="96" width="80" height="24" rx="12" fill="#00897b" fill-opacity="0.16"/><text x="250" y="112" font-size="11.5" fill="#00897b" text-anchor="middle" font-weight="600">Playwright</text></g>
+<g><rect x="298.4" y="96" width="42" height="24" rx="12" fill="#00897b" fill-opacity="0.16"/><text x="319" y="112" font-size="11.5" fill="#00897b" text-anchor="middle" font-weight="600">ARIA</text></g>
+<text x="28" y="144" font-size="13.5" fill="#c3cad4">Automated WCAG scans in CI · critical/serious violation gates · full Axe</text>
+<text x="28" y="165" font-size="13.5" fill="#c3cad4">results in reports · keyboard navigation · ARIA roles &amp; labels · color</text>
+<text x="28" y="186" font-size="13.5" fill="#c3cad4">contrast · focus order · screen-reader semantics</text>
+<line x1="28" y1="248" x2="532" y2="248" stroke="#2a3140"/>
+<text x="28" y="272" font-size="12.5" fill="#00897b" font-weight="600">▸ @accessibility suite — runs by TEST_TYPE</text>
+</svg>

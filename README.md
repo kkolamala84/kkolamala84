@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6f42c1&height=140&section=header&text=Krishna%20Mohan%20Kolamala&fontSize=36&fontColor=ffffff&animation=fadeIn" width="100%"/>
+
 # Krishna Mohan Kolamala
 
 ### Sr QA Lead · AI Automation Test Engineer · AI Evaluation Engineer
@@ -11,7 +13,9 @@
 ![Python](https://img.shields.io/badge/Python-LangGraph%20%C2%B7%20LangChain-3776ab)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088ff)
 
-Redmond, WA · Sr QA Lead, AI Automation @ Highspot (since 2022)
+Redmond, WA · Sr QA Lead, AI Automation @ Seismic
+
+<img src="https://skillicons.dev/icons?i=python,ts,nodejs,docker,githubactions,postgres,fastapi" height="40"/>
 
 </div>
 
@@ -28,17 +32,40 @@ My approach: treat evals like tests — versioned datasets, deterministic
 scorers where possible, slice-level pass rates (not just averages), honest
 confidence intervals on small samples, and gates that fail loudly.
 
-## Expertise
+## Highlights
 
-| Area | Depth |
-|------|-------|
-| **AI / LLM evaluation** | DeepEval, RAGAS, MLflow GenAI scorers, LLM-as-a-judge, golden-dataset design, champion/challenger A/B gates, red-teaming, PII/leakage checks |
-| **Agent & RAG systems** | LangGraph/LangChain multi-agent orchestration, hybrid retrieval (dense + BM25, RRF), Qdrant, RBAC + metadata filtering, MCP tools, checkpoint recovery |
-| **Test automation** | Playwright (TypeScript) at scale — POM, fixtures, multi-user auth, API + UI + accessibility (Axe), sharded CI; API contract testing from OpenAPI |
-| **Performance testing** | Grafana k6 by category — smoke, load, spike, stress, soak, breakpoint — with thresholds as CI gates and rate-limit-safe defaults |
-| **CI/CD & quality gates** | GitHub Actions (sharding, Docker images, Pages reports), PR gates, nightly triage, Allure/HTML reporting |
-| **Observability** | OpenTelemetry tracing (local/self-hosted), eval run records, trajectory & span-level verification |
-| **Languages & platforms** | Python, TypeScript/Node.js, SQL/SQLite/Postgres, Databricks/MLflow, Docker |
+- **15+ years** QA/test automation; leading AI automation at **Seismic**
+- Built a **55-test Playwright TypeScript framework** with sharded Docker CI (~1.5 min Regression) and a Claude Code agent pipeline
+- Built a **multi-agent RAG system** (LangGraph + Qdrant hybrid retrieval) with an eval harness gating at **52/54**, leakage/PII/toxicity at zero
+- Designed **champion/challenger eval gates** that correctly fail weaker model configs — with slice-level analysis and confidence intervals, not vanity averages
+- Performance testing across all six k6 categories with thresholds as CI gates
+
+## Projects at a glance
+
+| Project | What it proves | Headline result |
+|---------|---------------|-----------------|
+| [Playwright TypeScript Portfolio](https://github.com/kkolamala84/playwright-typescript-portfolio) | UI/API/accessibility automation at scale | 55 tests · 3 shards · ~1.5 min CI · Pages report |
+| [Multi-Agent Healthcare RAG](https://github.com/kkolamala84/multi-agent-rag-prod) | Agents + RAG + eval harness | Golden gate 52/54 · 0 leakage/PII |
+| [k6 Performance Tests](https://github.com/kkolamala84/k6-performance-tests) | Load/spike/stress/soak/breakpoint | p95 289ms smoke · hard VU cap |
+| [Product API Service](https://github.com/kkolamala84/product-api-service) | OpenAPI contract testing, PR gates | Client+tests generated per PR |
+| [Databricks AI Eval](https://github.com/kkolamala84/databricks_ai_eval) | MLflow GenAI evaluation at scale | Tool-coverage + LLM judges + Lakeview |
+
+## Technology cards
+
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/kkolamala84/multi-agent-rag-prod"><img src="assets/card-ai-agents.svg" width="100%" alt="AI Agents and RAG — LangChain, LangGraph, MCP, hybrid retrieval, top-k, spans"/></a></td>
+<td width="50%"><a href="https://github.com/kkolamala84/databricks_ai_eval"><img src="assets/card-ai-evals.svg" width="100%" alt="AI Evals and Metrics — DeepEval, RAGAS, MLflow, LLM-as-a-Judge"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/kkolamala84/playwright-typescript-portfolio"><img src="assets/card-playwright.svg" width="100%" alt="Playwright TypeScript Automation — POM, fixtures, sharded CI"/></a></td>
+<td width="50%"><a href="https://github.com/kkolamala84/product-api-service"><img src="assets/card-api-testing.svg" width="100%" alt="API Testing — REST, OpenAPI, contract testing, JWT"/></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/kkolamala84/k6-performance-tests"><img src="assets/card-k6.svg" width="100%" alt="Performance Testing with k6 — load, spike, stress, soak, breakpoint"/></a></td>
+<td width="50%"><a href="https://github.com/kkolamala84/playwright-typescript-portfolio"><img src="assets/card-accessibility.svg" width="100%" alt="Accessibility Testing — Axe-core, WCAG 2.1 A and AA"/></a></td>
+</tr>
+</table>
 
 ## Featured projects
 
