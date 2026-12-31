@@ -28,7 +28,7 @@
 <rect x="180" y="252" width="118" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/><text x="239" y="272" fill="#ffffff" text-anchor="middle">Playwright</text>
 <rect x="310" y="252" width="128" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/><text x="374" y="272" fill="#ffffff" text-anchor="middle">LangGraph</text>
 <rect x="450" y="252" width="84" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/><text x="492" y="272" fill="#ffffff" text-anchor="middle">k6</text>
-<rect x="546" y="252" width="150" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/><text x="621" y="272" fill="#ffffff" text-anchor="middle">@ Seismic · Redmond, WA</text>
+<rect x="546" y="252" width="228" height="30" rx="15" fill="#ffffff" fill-opacity="0.16"/><text x="660" y="272" fill="#ffffff" text-anchor="middle">@ Seismic · Redmond, WA</text>
 </g>
 </g>
 </svg>

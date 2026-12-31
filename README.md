@@ -35,20 +35,17 @@ confidence intervals on small samples, and gates that fail loudly.
 
 ## Technology cards
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/kkolamala84/multi-agent-rag-prod"><img src="assets/card-ai-agents.svg" width="100%" alt="AI Agents and RAG — LangChain, LangGraph, MCP, hybrid retrieval, top-k, spans"/></a></td>
-<td width="50%"><a href="https://github.com/kkolamala84/databricks_ai_eval"><img src="assets/card-ai-evals.svg" width="100%" alt="AI Evals and Metrics — DeepEval, RAGAS, MLflow, LLM-as-a-Judge"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/kkolamala84/playwright-typescript-portfolio"><img src="assets/card-playwright.svg" width="100%" alt="Playwright TypeScript Automation — POM, fixtures, sharded CI"/></a></td>
-<td width="50%"><a href="https://github.com/kkolamala84/product-api-service"><img src="assets/card-api-testing.svg" width="100%" alt="API Testing — REST, OpenAPI, contract testing, JWT"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/kkolamala84/k6-performance-tests"><img src="assets/card-k6.svg" width="100%" alt="Performance Testing with k6 — load, spike, stress, soak, breakpoint"/></a></td>
-<td width="50%"><a href="https://github.com/kkolamala84/playwright-typescript-portfolio"><img src="assets/card-accessibility.svg" width="100%" alt="Accessibility Testing — Axe-core, WCAG 2.1 A and AA"/></a></td>
-</tr>
-</table>
+<a href="https://github.com/kkolamala84/multi-agent-rag-prod"><img src="assets/card-ai-agents.svg" width="100%" alt="AI Agents &amp; RAG"/></a>
+
+<a href="https://github.com/kkolamala84/databricks_ai_eval"><img src="assets/card-ai-evals.svg" width="100%" alt="AI Evals &amp; Metrics"/></a>
+
+<a href="https://github.com/kkolamala84/playwright-typescript-portfolio"><img src="assets/card-playwright.svg" width="100%" alt="Playwright TypeScript Automation"/></a>
+
+<a href="https://github.com/kkolamala84/product-api-service"><img src="assets/card-api-testing.svg" width="100%" alt="API Testing"/></a>
+
+<a href="https://github.com/kkolamala84/k6-performance-tests"><img src="assets/card-k6.svg" width="100%" alt="Performance Testing — k6"/></a>
+
+<a href="https://github.com/kkolamala84/playwright-typescript-portfolio"><img src="assets/card-accessibility.svg" width="100%" alt="Accessibility Testing"/></a>
 
 ## Featured projects
 
