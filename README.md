@@ -1,22 +1,5 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6f42c1&height=140&section=header&text=Krishna%20Mohan%20Kolamala&fontSize=36&fontColor=ffffff&animation=fadeIn" width="100%"/>
-
-# Krishna Mohan Kolamala
-
-### Sr QA Lead · AI Automation Test Engineer · AI Evaluation Engineer
-
-**15+ years in QA & test automation — now building evaluation systems for LLM and agent products.**
-
-![AI Evals](https://img.shields.io/badge/AI_Evaluations-DeepEval%20%C2%B7%20RAGAS%20%C2%B7%20MLflow-6f42c1)
-![Playwright](https://img.shields.io/badge/Playwright-TypeScript-2ea44f)
-![Python](https://img.shields.io/badge/Python-LangGraph%20%C2%B7%20LangChain-3776ab)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub_Actions-2088ff)
-
-Redmond, WA · Sr QA Lead, AI Automation @ Seismic
-
-<img src="https://skillicons.dev/icons?i=python,ts,nodejs,docker,githubactions,postgres,fastapi" height="40"/>
-
+<img src="assets/header.svg" width="100%" alt="Krishna Mohan Kolamala — Sr QA Lead, AI Automation, AI Evaluation Engineer at Seismic"/>
 </div>
 
 ---
