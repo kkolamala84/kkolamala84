@@ -113,7 +113,7 @@ public API: hard 20-VU cap enforced in code, pacing sleeps, one shared login
 token, read-only workload, manual-only CI with summary artifacts. Thresholds
 (p95 latency, error rate, checks) fail the run like a quality gate.
 
-### 🏥 Healthcare RAG + DeepEval *(private)*
+### 🏥 [Healthcare RAG + DeepEval](https://github.com/kkolamala84/healthcare-rag-eval)
 Single-agent RAG over synthetic healthcare documents with a 36-case golden
 dataset, 9 deterministic DeepEval scorers, hybrid retrieval, OpenTelemetry
 tracing, Allure reporting, and a champion/challenger gate that correctly
@@ -124,7 +124,6 @@ statistical confidence before expanding.
 ## Currently
 
 - 🎯 Pivoting deeper into **AI Eval Test Engineer** roles — eval harness design, judge calibration, agent evaluation
-- 🎤 Preparing a talk on evaluation gates for LLM systems for **Innovate QA 2027** (Bellevue)
 - 🔬 Exploring agent trajectory evaluation and MCP-based tool testing
 
 ## Tech I reach for

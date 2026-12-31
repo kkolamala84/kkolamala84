@@ -1,21 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300" font-family="Roboto, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
-<defs><filter id="e" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000" flood-opacity="0.28"/></filter><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c4dff"/><stop offset="1" stop-color="#7c4dff" stop-opacity="0.55"/></linearGradient></defs>
-<rect x="8" y="8" width="544" height="284" rx="14" fill="#161b26" filter="url(#e)"/>
-<rect x="8" y="8" width="544" height="6" rx="3" fill="url(#g)"/>
-<circle cx="52" cy="58" r="24" fill="#7c4dff" fill-opacity="0.18"/>
-<text x="52" y="68" font-size="24" text-anchor="middle">🤖</text>
-<text x="92" y="56" font-size="21" font-weight="700" fill="#eceff4">AI Agents &amp; RAG</text>
-<text x="92" y="76" font-size="12" fill="#9aa4b2">Krishna Mohan Kolamala · Seismic</text>
-<g><rect x="28" y="96" width="74" height="24" rx="12" fill="#7c4dff" fill-opacity="0.16"/><text x="65" y="112" font-size="11.5" fill="#7c4dff" text-anchor="middle" font-weight="600">LangChain</text></g>
-<g><rect x="109.6" y="96" width="74" height="24" rx="12" fill="#7c4dff" fill-opacity="0.16"/><text x="146" y="112" font-size="11.5" fill="#7c4dff" text-anchor="middle" font-weight="600">LangGraph</text></g>
-<g><rect x="191.2" y="96" width="35" height="24" rx="12" fill="#7c4dff" fill-opacity="0.16"/><text x="209" y="112" font-size="11.5" fill="#7c4dff" text-anchor="middle" font-weight="600">RAG</text></g>
-<g><rect x="234.39999999999998" y="96" width="35" height="24" rx="12" fill="#7c4dff" fill-opacity="0.16"/><text x="252" y="112" font-size="11.5" fill="#7c4dff" text-anchor="middle" font-weight="600">MCP</text></g>
-<g><rect x="277.59999999999997" y="96" width="93" height="24" rx="12" fill="#7c4dff" fill-opacity="0.16"/><text x="324" y="112" font-size="11.5" fill="#7c4dff" text-anchor="middle" font-weight="600">Tool Calling</text></g>
-<g><rect x="378.4" y="96" width="86" height="24" rx="12" fill="#7c4dff" fill-opacity="0.16"/><text x="422" y="112" font-size="11.5" fill="#7c4dff" text-anchor="middle" font-weight="600">Multi-Agent</text></g>
-<text x="28" y="144" font-size="13.5" fill="#c3cad4">Hybrid retrieval (dense + BM25, RRF) · embeddings · chunking · top-k</text>
-<text x="28" y="165" font-size="13.5" fill="#c3cad4">tuning · reranking · planner/executor agents · shared memory ·</text>
-<text x="28" y="186" font-size="13.5" fill="#c3cad4">checkpoint recovery · RBAC + metadata filtering · guardrails ·</text>
-<text x="28" y="207" font-size="13.5" fill="#c3cad4">abstention · spans &amp; trajectory tracing · human-in-the-loop</text>
-<line x1="28" y1="248" x2="532" y2="248" stroke="#2a3140"/>
-<text x="28" y="272" font-size="12.5" fill="#7c4dff" font-weight="600">▸ Multi-Agent Healthcare RAG — golden gate 52/54, leakage/PII 0</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="330" viewBox="0 0 560 330" font-family="Roboto, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><filter id="e" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#000" flood-opacity="0.30"/></filter><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a1b9a"/><stop offset="1" stop-color="#ab47bc"/></linearGradient><clipPath id="clip"><rect x="8" y="8" width="544" height="314" rx="16"/></clipPath></defs>
+<rect x="8" y="8" width="544" height="314" rx="16" fill="#ffffff" filter="url(#e)"/>
+<g clip-path="url(#clip)"><rect x="8" y="8" width="544" height="104" fill="url(#g)"/><circle cx="330" cy="34" r="18" fill="#ffffff" fill-opacity="0.16"/><circle cx="537" cy="13" r="48" fill="#ffffff" fill-opacity="0.08"/><circle cx="344" cy="76" r="28" fill="#ffffff" fill-opacity="0.08"/><circle cx="365" cy="5" r="47" fill="#ffffff" fill-opacity="0.16"/><circle cx="457" cy="99" r="39" fill="#ffffff" fill-opacity="0.16"/><circle cx="342" cy="92" r="39" fill="#ffffff" fill-opacity="0.12"/><circle cx="495" cy="58" r="38" fill="#ffffff" fill-opacity="0.16"/><circle cx="512" cy="96" r="28" fill="#ffffff" fill-opacity="0.16"/><circle cx="392" cy="47" r="18" fill="#ffffff" fill-opacity="0.08"/><path d="M420 30 L470 58 L505 26 M470 58 L452 86 M470 58 L528 72" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.6" fill="none"/><circle cx="420" cy="30" r="3.5" fill="#ffffff" fill-opacity="0.75"/><circle cx="470" cy="58" r="3.5" fill="#ffffff" fill-opacity="0.75"/><circle cx="505" cy="26" r="3.5" fill="#ffffff" fill-opacity="0.75"/><circle cx="452" cy="86" r="3.5" fill="#ffffff" fill-opacity="0.75"/><circle cx="528" cy="72" r="3.5" fill="#ffffff" fill-opacity="0.75"/></g>
+<circle cx="56" cy="60" r="27" fill="#ffffff" fill-opacity="0.22"/>
+<circle cx="56" cy="60" r="27" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.6"/>
+<text x="56" y="71" font-size="27" text-anchor="middle">🤖</text>
+<text x="98" y="56" font-size="23" font-weight="800" fill="#ffffff">AI Agents &amp; RAG</text>
+<text x="98" y="80" font-size="13.5" fill="#ffffff" fill-opacity="0.92" font-weight="500">LangChain · LangGraph · MCP</text>
+<rect x="28" y="126" width="77" height="26" rx="13" fill="#6a1b9a"/><text x="67" y="143" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">LangChain</text>
+<rect x="113.4" y="126" width="77" height="26" rx="13" fill="#6a1b9a"/><text x="152" y="143" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">LangGraph</text>
+<rect x="198.8" y="126" width="38" height="26" rx="13" fill="#6a1b9a"/><text x="218" y="143" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">RAG</text>
+<rect x="244.60000000000002" y="126" width="38" height="26" rx="13" fill="#6a1b9a"/><text x="264" y="143" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">MCP</text>
+<rect x="290.40000000000003" y="126" width="97" height="26" rx="13" fill="#6a1b9a"/><text x="339" y="143" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Tool Calling</text>
+<rect x="395.6" y="126" width="91" height="26" rx="13" fill="#6a1b9a"/><text x="441" y="143" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Multi-Agent</text>
+<text x="28" y="178" font-size="13.5" fill="#263238">Hybrid retrieval (dense + BM25, RRF) · embeddings · chunking · top-k</text>
+<text x="28" y="199" font-size="13.5" fill="#263238">tuning · reranking · planner/executor agents · shared memory ·</text>
+<text x="28" y="220" font-size="13.5" fill="#263238">checkpoint recovery · RBAC + metadata filtering · guardrails ·</text>
+<text x="28" y="241" font-size="13.5" fill="#263238">abstention · spans &amp; trajectory tracing · human-in-the-loop</text>
+<line x1="28" y1="280" x2="532" y2="280" stroke="#e0e6ec" stroke-width="1.4"/>
+<text x="28" y="306" font-size="13" fill="#6a1b9a" font-weight="800">▸ Multi-Agent Healthcare RAG — gate 52/54</text>
 </svg>
